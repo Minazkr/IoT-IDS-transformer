@@ -9,7 +9,7 @@ The fog layer executes localized spatial feature compression using a frozen vari
 
 ## Repository Structure
 
-
+```text
 .
 ├── preprocess.py      # Zero-leakage preprocessing pipeline (fitted strictly on train split)
 ├── models.py          # PyTorch implementations of Fog VAE, LoRA Transformer, and Cloud LSTM
