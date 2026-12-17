@@ -43,3 +43,21 @@ python cloud_node.py
 3. Run the Fog Inference Node
 On the Raspberry Pi 4 (or local testbed), execute the fog worker:
 python fog_node.py
+## 🍓 Raspberry Pi 4 Deployment Guide
+
+To deploy and benchmark the FCHAM Fog Node on physical Raspberry Pi 4 Model B hardware:
+
+### 1. Prerequisites & System Setup
+- **OS:** Raspberry Pi OS (64-bit recommended).
+- **Network:** Ensure the Raspberry Pi and Cloud Server are on the same local network or reachable via IP.
+
+### 2. Install System Dependencies & MQTT Broker
+Run the following commands in the Raspberry Pi terminal:
+
+```bash
+# Update package list and install system libraries
+sudo apt update && sudo apt install -y python3-pip mosquitto mosquitto-clients
+
+# Start Mosquitto MQTT service
+sudo systemctl enable mosquitto
+sudo systemctl start mosquitto
