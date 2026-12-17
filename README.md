@@ -17,3 +17,12 @@ The fog layer executes localized spatial feature compression using a frozen vari
 ├── cloud_node.py      # Cloud temporal aggregation worker and MQTT feedback controller
 ├── requirements.txt   # Core Python dependencies
 └── README.md          # Project documentation
+## Hardware & Environment Setup
+System Requirements
+Fog Node (Physical Evaluation): Raspberry Pi 4 Model B (8 GB RAM, Quad-core ARM Cortex-A72 @ 1.5 GHz).
+Cloud Node: GPU-enabled environment (tested on NVIDIA Tesla T4 GPU, 16 GB VRAM).
+Python Version: Python 3.10+
+MQTT Broker: Eclipse Mosquitto (or any standard MQTT broker).
+## Dependencies
+Install the required packages using pip:
+pip install -r requirements.txt
