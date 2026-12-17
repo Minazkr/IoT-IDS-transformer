@@ -28,3 +28,18 @@ MQTT Broker: Eclipse Mosquitto (or any standard MQTT broker).
 ## Dependencies
 Install the required packages using pip:
 pip install -r requirements.txt
+## Data Pipeline & Preprocessing
+To prevent data leakage, all feature transformations (imputation, standardization, and one-hot encoding) are fitted strictly on the training split (preprocess.py).
+Exact-Duplicate Filtering: Conflicting duplicate records are resolved prior to partitioning.
+Data Partitioning: Evaluated under a fixed 60% training, 10% validation, 10% feedback calibration, and 20% test split.
+No Resampling on Test Data: SMOTE and feature selection are omitted from held-out test splits to preserve real-world traffic distributions.
+## Execution Workflow
+1. Start the MQTT Broker
+Ensure Mosquitto is running on your network:
+mosquitto -v
+2. Run the Cloud Aggregator Node
+On the server/GPU environment, start the cloud listener:
+python cloud_node.py
+3. Run the Fog Inference Node
+On the Raspberry Pi 4 (or local testbed), execute the fog worker:
+python fog_node.py
