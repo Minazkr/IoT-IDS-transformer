@@ -17,7 +17,7 @@ The fog layer executes localized spatial feature compression using a frozen vari
 ├── cloud_node.py      # Cloud temporal aggregation worker and MQTT feedback controller
 ├── requirements.txt   # Core Python dependencies
 └── README.md          # Project documentation
-'''
+```
 
 ## Hardware & Environment Setup
 System Requirements
